@@ -1,35 +1,37 @@
-# 🛡️ Smart NetGuard AI
-## 📸 Project Dashboard
+# 🛡️ SOC-Dashboard
 
-![Smart NetGuard AI Dashboard](SOC-Dashboard.png)
 ### AI-Powered Cybersecurity Monitoring & Threat Detection System
 
-Smart NetGuard AI is a full-stack cybersecurity project designed to monitor suspicious activities, detect potential cyber threats, and provide intelligent security insights through AI-powered analysis.
+SOC-Dashboard is a full-stack AI-powered cybersecurity project designed to monitor suspicious activities, detect potential cyber threats, and provide intelligent security insights through AI-driven analysis.
+
+It combines Python-based honeypots, AI-powered attack classification, security monitoring, and automated Telegram alerts to enhance threat detection and cybersecurity visibility.
+
+## 📸 Project Dashboard
+
+![SOC Dashboard](SOC-Dashboard.png)
 
 ## 🚀 Features
 
-- Python-based SSH and HTTP Honeypot Monitoring
+- Python-Based SSH and HTTP Honeypot Monitoring
 - AI-Driven Attack Classification
 - Suspicious Activity and Threat Detection
 - Real-Time Security Monitoring Dashboard
 - Automated Telegram Security Alerts
 - Threat Logging and Analysis
-- Backend and Frontend Integration
+- Frontend and Backend Integration
 
 ## 🛠️ Tech Stack
 
-**Frontend:** React.js, Vite, JavaScript, CSS
-
-**Backend:** Python
-
-**AI & Security:** Machine Learning, Gemini AI, Honeypot Technology
-
-**Database & Alerts:** MongoDB, Telegram Bot API
+- **Frontend:** React.js, Vite, JavaScript, CSS
+- **Backend:** Python
+- **AI & Security:** Machine Learning, Gemini AI, Honeypot Technology
+- **Database:** MongoDB
+- **Alerts:** Telegram Bot API
 
 ## 📂 Project Structure
 
 ```text
-Smart-NetGuardAI/
+SOC-Dashboard/
 ├── backend/
 │   ├── ai_brain.py
 │   ├── attack_bot.py
@@ -41,15 +43,13 @@ Smart-NetGuardAI/
 └── README.md
 ```
 
-## 🎯 Objective
+## 🎯 Project Objective
 
-To build an intelligent security monitoring system that identifies suspicious network activities, analyzes potential threats, and helps improve cybersecurity awareness through automated detection and alerting.
+To develop an intelligent cybersecurity monitoring system that detects suspicious network activities, analyzes potential threats, and provides security insights through AI-powered monitoring and automated alerting.
 
-## 👩‍💻 Developed By
+## 👨‍💻 Developed By
 
-Ritesh Singh Thakur
+**Ritesh Singh Thakur**
 
 MCA Student
-
-
 
