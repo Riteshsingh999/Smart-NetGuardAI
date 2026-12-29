@@ -20,7 +20,7 @@ Smart NetGuard AI is a full-stack cybersecurity project designed to monitor susp
 
 **Frontend:** React.js, Vite, JavaScript, CSS
 
-**Backend:** Python, Flask
+**Backend:** Python
 
 **AI & Security:** Machine Learning, Gemini AI, Honeypot Technology
 
@@ -49,7 +49,7 @@ To build an intelligent security monitoring system that identifies suspicious ne
 
 Ritesh Singh Thakur
 
-MCA Student | Software Developer | Cybersecurity 
+MCA Student
 
 
 
