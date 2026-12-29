@@ -1,5 +1,7 @@
 # 🛡️ Smart NetGuard AI
+## 📸 Project Dashboard
 
+![Smart NetGuard AI Dashboard](Screenshot%202026-08-23%20153752.png)
 ### AI-Powered Cybersecurity Monitoring & Threat Detection System
 
 Smart NetGuard AI is a full-stack cybersecurity project designed to monitor suspicious activities, detect potential cyber threats, and provide intelligent security insights through AI-powered analysis.
